@@ -1,0 +1,118 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #2f3336;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.headerTitle {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.userLabel {
+  color: #71767b;
+  font-size: 14px;
+}
+
+.logoutButton {
+  background: none;
+  border: 1px solid #2f3336;
+  border-radius: 9999px;
+  color: #e7e9ea;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 6px 14px;
+  transition: background 0.2s;
+}
+
+.logoutButton:hover {
+  background: #1a1a1a;
+}
+
+.feed {
+  flex: 1;
+}
+
+.loadingText,
+.empty {
+  padding: 48px 20px;
+  text-align: center;
+  color: #71767b;
+  font-size: 15px;
+}
+
+.post {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #2f3336;
+  transition: background 0.15s;
+}
+
+.post:hover {
+  background: #080808;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #1d9bf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.postBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.postMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.postUser {
+  font-weight: 700;
+  font-size: 15px;
+  color: #e7e9ea;
+}
+
+.postTime {
+  color: #71767b;
+  font-size: 14px;
+}
+
+.postContent {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #e7e9ea;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
